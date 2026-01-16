@@ -1,0 +1,49 @@
+{
+  "blogs": [
+    {
+      "id": "1",
+      "title": "Future of Fintech",
+      "category": [
+        "FINANCE",
+        "TECH"
+      ],
+      "description": "Exploring how AI and blockchain are reshaping financial services",
+      "date": "2026-01-11T09:12:45.120Z",
+      "coverImage": "https://images.pexels.com/photos/6801648/pexels-photo-6801648.jpeg",
+      "content": "Full blog content goes here."
+    },
+    {
+      "id": "9306",
+      "title": "aefaef",
+      "description": "aefaef",
+      "content": "easfaef",
+      "category": [
+        "GENERAL"
+      ],
+      "date": "2026-01-16T10:50:04.957Z",
+      "coverImage": "https://images.pexels.com/photos/6801648/pexels-photo-6801648.jpeg"
+    },
+    {
+      "id": "8a03",
+      "title": "cricket",
+      "description": "played match",
+      "content": "ind won by 7 wicket",
+      "category": [
+        "GENERAL"
+      ],
+      "date": "2026-01-16T10:54:47.857Z",
+      "coverImage": "https://images.pexels.com/photos/6801648/pexels-photo-6801648.jpeg"
+    },
+    {
+      "id": "0e1d",
+      "title": "Exercise",
+      "description": "do",
+      "content": "do it everyday",
+      "category": [
+        "GENERAL"
+      ],
+      "date": "2026-01-16T10:58:23.158Z",
+      "coverImage": "https://images.unsplash.com/photo-1761839258420-5c3e2f2e2a74?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDF8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    }
+  ]
+}
